@@ -19,4 +19,6 @@ Welcome to the **Atex Ovi WA Base Button Wiki** — a quick reference for setup,
 
 ---
 
-Built by **Atex Ovi** • Powered by **Baileys Framework**
+<p align="center">
+  Built by <b>Atex Ovi</b> • Powered by <b>Baileys Framework</b>
+</p>
