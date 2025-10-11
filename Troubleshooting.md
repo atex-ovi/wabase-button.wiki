@@ -1,4 +1,4 @@
-# 🧩 Troubleshooting
+# 🛠️ Troubleshooting
 
 **Common Issues:**
 1. Pairing code not showing → Restart `npm start`
