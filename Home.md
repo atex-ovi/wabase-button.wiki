@@ -1,16 +1,18 @@
 # **Atex Ovi WA Base Button Wiki**
 
-Welcome to the **Atex Ovi WA Base Button Wiki** — your quick reference for setup, configuration, and usage.
+Welcome to the **Atex Ovi WA Base Button Wiki** — a quick reference for setup, usage, and maintenance.
 
-Built on top of [**atexovi-baileys**](https://www.npmjs.com/package/atexovi-baileys), an interactive WhatsApp library for Node.js.
-
-## Quick Links
-- [Installation](./Installation.md)
-- [Configuration](./Configuration.md)
-- [Features](./Features.md)
-- [Troubleshooting](./Troubleshooting.md)
-- [Contributing](./Contributing.md)
+> 📦 Powered by [atexovi-baileys](https://www.npmjs.com/package/atexovi-baileys)
 
 ---
 
-> 💡 Created by **Atex Ovi** • Powered by **AtexOvi-Baileys Framework**
+## Quick Links
+- [Installation](https://github.com/atex-ovi/wabase-button/wiki/Installation)
+- [Configuration](https://github.com/atex-ovi/wabase-button/wiki/Configuration)
+- [Features](https://github.com/atex-ovi/wabase-button/wiki/Features)
+- [Troubleshooting](https://github.com/atex-ovi/wabase-button/wiki/Troubleshooting)
+- [Contributing](https://github.com/atex-ovi/wabase-button/wiki/Contributing)
+
+---
+
+Built by **Atex Ovi** • Powered by **Baileys Framework**
