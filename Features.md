@@ -9,4 +9,4 @@
 | Copy Button | ✅ | Copies predefined text to clipboard |
 | Combination Buttons | ✅ | Mix multiple button types in one message |
 
-> 🧩 Additional button enhancements and extended context features are documented in the [**atexovi-baileys** repository](https://github.com/atex-ovi/atexovi-baileys).
+> 🧩 Additional button enhancements and extended context features are documented in the [**atexovi-baileys** repository](https://github.com/atex-ovi/baileys).
