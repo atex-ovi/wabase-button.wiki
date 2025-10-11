@@ -6,4 +6,4 @@
 <br>
 
 [🏠 Back to Wiki Home](https://github.com/atex-ovi/wabase-button/wiki)
-[🔗 wabase-button v1.0.0] (https://github.com/atex-ovi/wabase-button)
+[🔗 wabase-button v1.0.0](https://github.com/atex-ovi/wabase-button)
