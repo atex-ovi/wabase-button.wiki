@@ -1,4 +1,7 @@
 # **Atex Ovi WA Base Button Wiki**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/atex-ovi/wabase-assets/main/wiki-wabse.jpg" width="80%">
+</p>
 
 Welcome to the **Atex Ovi WA Base Button Wiki** — a quick reference for setup, usage, and maintenance.
 
