@@ -8,4 +8,4 @@
 - [🤝 Contributing](https://github.com/atex-ovi/wabase-button/wiki/Contributing)
 
 ---
-🧩 Built by **Atex Ovi**
+👨‍💻 Built by **Atex Ovi**
