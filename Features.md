@@ -2,12 +2,11 @@
 
 | Feature | Status | Description |
 |----------|---------|-------------|
-| Quick Reply Button | ✅ | Interactive WhatsApp replies |
-| URL Button | ✅ | Open external links |
-| Call Button | ✅ | Call directly from WhatsApp |
-| Copy Button | ✅ | Copy text button |
-| Anti-Call | ✅ | Auto reject incoming calls |
-| Translate | ✅ | Multi-language translation |
-| Typing Effect | ✅ | Simulated typing status |
+| List Button | ✅ | Displays menu options with multiple choices |
+| Quick Reply Button | ✅ | Single-tap interactive response |
+| URL Button | ✅ | Opens external web links |
+| Call Button | ✅ | Directly initiates a phone call |
+| Copy Button | ✅ | Copies predefined text to clipboard |
+| Combination Buttons | ✅ | Mix multiple button types in one message |
 
-> You can customize button labels and messages easily.
+> 🧩 Additional button enhancements and extended context features are documented in the [**atexovi-baileys** repository](https://github.com/atex-ovi/atexovi-baileys).
