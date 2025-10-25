@@ -6,9 +6,9 @@
 
 Welcome to the **Atex Ovi WA Base Button Wiki** — a quick reference for setup, usage, and maintenance.
 
-> 📦 Powered by [atexovi-baileys](https://www.npmjs.com/package/atexovi-baileys)
-
----
+> [!NOTE]
+> 📦 This project is built on top of [**atexovi-baileys**](https://www.npmjs.com/package/atexovi-baileys) – an extended Baileys library with enhanced button and context features.
+<hr>
 
 ## Quick Links
 - [Installation](https://github.com/atex-ovi/wabase-button/wiki/Installation)
