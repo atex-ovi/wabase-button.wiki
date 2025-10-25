@@ -18,4 +18,5 @@ npm install
 npm run pairing
 ```
 
-> 💡 After running, follow the pairing code on the terminal to link your WhatsApp.
+> [!TIP]
+> After running, follow the pairing code on the terminal to link your WhatsApp.
