@@ -6,4 +6,7 @@
 3. Module error → Run `npm install` again
 4. Session expired → Delete `session/` folder and re-pair
 
-> Tip: Always use Node.js 20+ for better stability.
+<br>
+
+> [!TIP]
+> Always use **Node.js 20+** for better stability and compatibility.
