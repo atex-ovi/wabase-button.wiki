@@ -8,4 +8,7 @@ We welcome contributions!
 3. Commit your changes
 4. Open a pull request
 
+<br>
+
+> [!NOTE]
 > Follow code style and structure similar to the main branch.
